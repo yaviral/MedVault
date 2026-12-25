@@ -171,7 +171,7 @@ REACT_APP_CLOUDINARY_CLOUD_NAME=your_cloud_name
 
 #### Step 1: Clone the repository
 ```bash
-git clone https://github.com/wolAnsh/MEDVAULT.git
+git clone https://github.com/yaviral/MEDVAULT.git
 cd React-Landing-Page-Template
 ```
 
@@ -263,7 +263,6 @@ npm start
 
 ---
 
-## 👤 Author & License
+## 👤 Author
 
-- **Author:** Anshu Kumar
-- **License:** [ISC License](LICENSE)
+- **Author:** Aviral Yadav
